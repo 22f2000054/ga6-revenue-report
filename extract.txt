@@ -1,0 +1,2 @@
+﻿1. Opened the interactive revenue chart page and inspected the inline module script payload containing the base64 PNG tooltips for D01-D12.
+2. Rendered all 12 base64 PNG images in the DOM and extracted the exact whole-dollar integer for each date code into report.json.
